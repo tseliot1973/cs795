@@ -1,0 +1,17 @@
+# Build the TCP session extractor (also requires a C++17 compiler and libpcap headers).
+nanobind
+setuptools
+
+# Model loading, chat templates, classification, and training
+Jinja2>=3.1.0
+joblib
+numpy
+peft
+safetensors
+scikit-learn
+torch
+transformers>=4.51
+
+# Plotting and tests
+matplotlib
+pytest
