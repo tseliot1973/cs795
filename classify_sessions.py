@@ -180,10 +180,10 @@ def evaluate(args, db):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--task", choices=TASK_INSTRUCTIONS, default="tls-validity",
+    parser.add_argument("--task", choices=TASK_INSTRUCTIONS, default="c2",
                         help="positive class: invalid TLS ordering (tls-validity) or C2 traffic (c2)")
-    parser.add_argument("--input", type=Path, default=Path("mixed.tls_sessions.json"))
-    parser.add_argument("--model", type=Path, default=Path("models/Qwen3-8B"))
+    parser.add_argument("--input", type=Path)
+    parser.add_argument("--model", type=Path)
     parser.add_argument("-o", "--output", type=Path, default=Path("mixed.classifications.sqlite3"))
     parser.add_argument("--device", choices=("auto", "cpu", "mps", "cuda"), default="auto")
     parser.add_argument("--batch-size", type=positive_int, default=1)
