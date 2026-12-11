@@ -7,7 +7,7 @@ This project focuses on finding decodable information between benign TLS and TLS
 - Classification
 - Probe Training
 
-Before replicating project code please use the hugging face library to download the Qwen 3 or GLM 4 models.
+Before replicating project code please use the hugging face library to download the Qwen 3 or GLM 4 models.  Python dependencies are documented in the requirements.txt file.
 
 ## Dataset Creation
 Dataset creation includes PCAP Data Ingestion and Shuffling Input.  Additionally, a synthetic dataset can be created as a baseline for evaluation.
